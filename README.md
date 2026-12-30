@@ -2,9 +2,9 @@
 
 # Kanhaiya Mehta
 
-**CS undergrad at IIIT Dharwad · Applied AI, data systems and quantum computing**
+**Third-year CS undergrad at IIIT Dharwad · Applied AI, data systems and quantum computing**
 
-🏆 5 hackathon podiums · National finalist, Meta × PyTorch × Hugging Face OpenEnv Hackathon
+🏆 5 hackathon podiums · National finalist, Meta × PyTorch × Hugging Face OpenEnv Hackathon · Global Nominee, NASA Space Apps Challenge · Jenkins contributor
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/kanhaiya-mehta-b70aa7324)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:kanhaiyakumar76618@gmail.com)
@@ -25,6 +25,8 @@
 | 🥉 **3rd place** | Qollab × IonQ Global Quantum Hackathon 2026 (997 participants) | [The Locked Museum](https://github.com/Kanhaiya76618/quantum-odyssey-locked-museum) |
 | 🥉 **2nd runner-up** | HAL Hackathon | RagVault |
 | 🎯 **National finalist**, top 800 persons of 32,000+ persons | Meta × PyTorch × Hugging Face OpenEnv Hackathon 2026 | [EnterpriseOps Arena](https://github.com/Kanhaiya76618/Meta-Hackathon) |
+| 🌍 **Global Nominee** | NASA Space Apps Challenge | |
+| 🏅 **7th overall**, 1st in college | NxtWave Hackathon | |
 
 ---
 
@@ -37,6 +39,16 @@
 | 🥈 **[DataMind (Nexora)](https://github.com/Kanhaiya76618/DataMind)** | Ask Snowflake questions in plain English. A local Gemma 4 model writes the SQL; six layers of code check it, and every number in the answer is traced to the rows it came from. **94% (62/66)** on a hand-written benchmark over TPC-H (8.7M rows); 206 automated tests. | Python, FastAPI, Snowflake, DuckDB, Ollama, React |
 | 🥉 **[Quantum Odyssey: The Locked Museum](https://github.com/Kanhaiya76618/quantum-odyssey-locked-museum)** | A five-floor museum of quantum history (71 milestones) where every staircase is locked by a puzzle only quantum mechanics can solve: interference, entanglement, teleportation, Grover search. Built with Arnav Angarkar. | JavaScript, Python, IonQ, Qollab |
 | 🎯 **[EnterpriseOps Arena](https://github.com/Kanhaiya76618/Meta-Hackathon)** | Multi-agent RL environment where IT, manager, finance and oversight agents run a simulated enterprise. Trained Qwen2.5-3B with GRPO and 4-bit LoRA on a single T4; peak episode score **+77%**. | PyTorch, TRL, Unsloth, OpenEnv |
+
+---
+
+### 🔧 Open Source
+
+Three pull requests merged into [Jenkins](https://github.com/jenkinsci/jenkins):
+
+- [#27448](https://github.com/jenkinsci/jenkins/pull/27448): show a badge for active system notifications on the System management link
+- [#27428](https://github.com/jenkinsci/jenkins/pull/27428): share load statistics between equivalent label expressions
+- [#27414](https://github.com/jenkinsci/jenkins/pull/27414): fix a breadcrumbs crash when the logo item is missing
 
 ---
 
