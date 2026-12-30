@@ -25,8 +25,8 @@
 | 🥉 **3rd place** | Qollab × IonQ Global Quantum Hackathon 2026 (997 participants) | [The Locked Museum](https://github.com/Kanhaiya76618/quantum-odyssey-locked-museum) |
 | 🥉 **2nd runner-up** | HAL Hackathon | RagVault |
 | 🎯 **National finalist**, top 800 persons of 32,000+ persons | Meta × PyTorch × Hugging Face OpenEnv Hackathon 2026 | [EnterpriseOps Arena](https://github.com/Kanhaiya76618/Meta-Hackathon) |
-| 🌍 **Global Nominee** | NASA Space Apps Challenge | |
-| 🏅 **7th overall**, 1st in college | NxtWave Hackathon | |
+| 🌍 **Global Nominee** | NASA Space Apps Challenge | [Last Known Position](https://github.com/Kanhaiya76618/abandoned-not-forgotten) |
+| 🏅 **7th overall**, 1st in college | NxtWave Hackathon | [Swayam-sevak](https://github.com/Kanhaiya76618/civic-pilot) |
 
 ---
 
